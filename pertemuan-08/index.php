@@ -166,7 +166,7 @@
                 Silakan tinggalkan pesan, kritik, atau saran untuk kami.
             </p>
 
-            <form method="post" action="">
+            <form method="post" action="hasil.php">
                 <form action="hasil.php" method="POST">
                 <input type="text" name="Nama Lengkap" placeholder="Masukkan nama lengkap">
                 <input type="email" name="Email" placeholder="Masukkan email">
