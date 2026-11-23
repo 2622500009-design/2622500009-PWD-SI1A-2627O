@@ -2,7 +2,7 @@
 #kode setelah
 session_start();
 require_once("fungsi.php"); #Penggunaan require_once() memastikan berkas tersebut tersedia dan tidak
-dimuat berulang kali.
+#dimuat berulang kali.
 // P9: Memproses data formulir dan menyimpannya ke dalam session.
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
 $nama = trim((string) ($_POST["nama"] ?? ""));
