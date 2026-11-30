@@ -11,6 +11,12 @@ require_once("koneksi.php");
 $sql = "SELECT * FROM tbl_kontak_2622250009";
 $hasil = mysqli_query($koneksi, $sql);
 
+// P11: Memeriksa keberhasilan kueri SELECT.
+if (!$hasil) {
+die("Kueri SELECT gagal dijalankan.");
+}
+
+
 #kode setelah
 session_start();
 // P9: Memproses data formulir dan menyimpannya ke dalam session.
