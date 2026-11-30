@@ -2,3 +2,4 @@
 analisis kebutuhan data dan dasar MySQL satu tabel
 - menyalin artefak pertemuan -10 ke pertemuan -11 sebagai baseline
 - menyiapkan direktori dan lingkungan pengembangan pertemuan 11
+- memeriksa kesiapan basis data dan tabel kontak p11
