@@ -7,3 +7,4 @@ analisis kebutuhan data dan dasar MySQL satu tabel
 - menentukan parameter koneksi basis data P11
 - mengatur pelaporan kesalahan MySQLi P11"
 - mengimplementasikan koneksi PHP-MySQL menggunakan MySQLi
+- menguji koneksi dari PHP ke MySQL dengan file sementara Bernama uji_koneksi.php
