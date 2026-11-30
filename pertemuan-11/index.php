@@ -7,6 +7,8 @@ require_once("fungsi.php"); #Penggunaan require_once() memastikan berkas tersebu
 
 #P11
 require_once("koneksi.php");
+// P11: Mengambil data kontak dari basis data menggunakan operasi READ.
+$sql = "SELECT * FROM tbl_kontak_2622250009";
 
 #kode setelah
 session_start();
