@@ -9,3 +9,4 @@ analisis kebutuhan data dan dasar MySQL satu tabel
 - mengimplementasikan koneksi PHP-MySQL menggunakan MySQLi
 - menguji koneksi dari PHP ke MySQL dengan file sementara Bernama uji_koneksi.php
 - menguji penanganan kegagalan koneksi PHP-MySQL
+- menyiapkan pemuatan berkas koneksi pada P11
