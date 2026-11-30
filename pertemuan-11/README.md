@@ -17,3 +17,4 @@ analisis kebutuhan data dan dasar MySQL satu tabel
 - menjalankan kueri SELECT menggunakan MySQLi
 - menambahkan pemeriksaan kegagalan kueri SELECT
 - mengambil hasil SELECT menggunakan mysqli_fetch_assoc
+- memeriksa hasil pengambilan data kontak
