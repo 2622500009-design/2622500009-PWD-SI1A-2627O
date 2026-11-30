@@ -11,3 +11,4 @@ analisis kebutuhan data dan dasar MySQL satu tabel
 - menguji penanganan kegagalan koneksi PHP-MySQL
 - menyiapkan pemuatan berkas koneksi pada P11
 - mengintegrasikan berkas koneksi pada index P11
+- memeriksa alur ketersediaan koneksi pada index P11
