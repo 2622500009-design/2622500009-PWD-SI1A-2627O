@@ -7,7 +7,7 @@ require_once("fungsi.php"); #Penggunaan require_once() memastikan berkas tersebu
 require_once("koneksi.php");
 
 // P11: Mengambil data kontak dari basis data menggunakan operasi READ.
-$sql = "SELECT * FROM tbl_kontak_2622250009";
+$sql = "SELECT * FROM tbl_pwd_2622500009";
 $hasil = mysqli_query($koneksi, $sql);
 
 // P11: Memeriksa keberhasilan kueri SELECT.
@@ -146,7 +146,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $minatSimpan = implode(',', $minat);
         $semesterSimpan = (int) $semesterForm;
 
-        $stmt = mysqli_prepare($koneksi, "INSERT INTO tbl_kontak_2622500008 (nama, email, semester, tanggal, jenis_pesan, prodi, minat, pesan) VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
+        $stmt = mysqli_prepare($koneksi, "INSERT INTO tbl_pwd_2622500009 (nama, email, semester, tanggal, jenis_pesan, prodi, minat, pesan) VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
         );
         mysqli_stmt_bind_param($stmt, "ssisssss", $nama, $email, $semesterSimpan, $tanggal, $jenisPesan, $prodi, $minatSimpan, $pesan);
         mysqli_stmt_execute($stmt);
@@ -170,9 +170,7 @@ $prodi = $_SESSION['prodi'] ?? '';
 $minat = $_SESSION['minat'] ?? [];
 $pesan = $_SESSION['pesan'] ?? '';
 ?>
-// P9: Larik terindeks untuk menyimpan teknologi web yang dipelajari.
-$teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
-?>
+
 <!doctype html>
 <html lang="id">
 <head>
