@@ -5,7 +5,7 @@ require_once("koneksi.php"); # P11
 
 // P11
 // >>> HANYA BARIS INI YANG PERLU ANDA SESUAIKAN: nama tabel persis dari phpMyAdmin <<<
-$namaTabel = "tbl_kontak_2622500009";
+$namaTabel = "tbl_pwd_2622500009";";
 
 $sql = "SELECT * FROM `$namaTabel`";
 $hasil = mysqli_query($koneksi, $sql);

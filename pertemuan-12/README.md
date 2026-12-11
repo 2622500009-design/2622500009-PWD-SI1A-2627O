@@ -30,7 +30,7 @@ sisi peladen, pola Post-Redirect-Get (PRG), flash message, dan old input berbasi
 - Artefak `pertemuan-11` disalin ke `pertemuan-12` sebagai baseline, `pertemuan-11` tidak diubah.
 - Lingkungan: Laragon (Apache dan MySQL berjalan).
 - Basis data: `db_pwd_2622500009`
-- Tabel: `tbl_kontak_2622500009` (9 atribut: id, nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan;
+- Tabel: `tbl_pwd_2622500009;` (9 atribut: id, nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan;
   `id` primary key dengan AUTO_INCREMENT).
 
 ## D. Pemrosesan dan Validasi Data Formulir
