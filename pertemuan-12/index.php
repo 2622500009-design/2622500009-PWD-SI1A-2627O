@@ -4,8 +4,8 @@ require_once("fungsi.php");
 require_once("koneksi.php"); # P11
 
 // P11
-// >>> HANYA BARIS INI YANG PERLU ANDA SESUAIKAN: nama tabel persis dari phpMyAdmin <<<
-$namaTabel = "tbl_pwd_2622500009";";
+// Nama tabel persis seperti di phpMyAdmin.
+$namaTabel = "tbl_pwd_2622500009";
 
 $sql = "SELECT * FROM `$namaTabel`";
 $hasil = mysqli_query($koneksi, $sql);
@@ -23,8 +23,7 @@ while ($baris = mysqli_fetch_assoc($hasil)) {
 }
 
 // =====================================================================
-// P12: Mengambil dan memvalidasi data formulir.   <-- BLOK BARU (D.2)
-// Letaknya: SETELAH kode P11 di atas, SEBELUM komentar // P6 di bawah.
+// P12: Mengambil dan memvalidasi data formulir.
 // =====================================================================
 $errors = [];
 
@@ -142,7 +141,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     // melihat hasil pilihan checkbox, lalu beri // lagi atau hapus setelah selesai uji.
     // var_dump($minatValid, $minat, $errors); exit;
 
-    // Menyimpan input untuk ditampilkan kembali jika gagal (dipakai penuh di Tahap F).
+    // Menyimpan input untuk ditampilkan kembali jika gagal.
     $oldInput = [
         "nama" => $nama,
         "email" => $email,
@@ -226,7 +225,7 @@ unset($_SESSION["form_errors"]);
 unset($_SESSION["status_validasi"]);
 unset($_SESSION["old_input"]);
 // =====================================================================
-// Akhir blok P12 (D.2)
+// Akhir blok P12
 // =====================================================================
 
 // P6
