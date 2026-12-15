@@ -308,7 +308,7 @@ $minatForm = $recordDitemukan
 
 // P6
 $nim = "2622500009";
-$namaMahasiswa = "Dhifa Fahrunnisa";
+$namaMahasiswa = "Dhifa Fahrunnisah";
 $programStudi = "SI";
 $tahunAkademik = "2026/2027";
 $semester = 1;
